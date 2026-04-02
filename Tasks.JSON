@@ -1,0 +1,40 @@
+[
+  {
+    "type": "NotificationTask",
+    "name": "exercise reminder",
+    "run_at": "2026-03-23 09:00:00",
+    "message": "Time to drink Water!",
+    "interval_seconds": 10
+  },
+  {
+    "type": "EmailTask",
+    "name": "Morning Email",
+    "run_at": "2026-03-23 09:00:00",
+    "sender": "dev.k.sharma00@gmail.com",
+    "to": "0201me201028@gmail.com",
+    "subject": "Good Morning",
+    "body": "Hello second time from Task Scheduler!",
+    "interval_seconds": null
+  },
+  {
+    "type": "OpenAppTask",
+    "name": "Open Chrome",
+    "run_at": "2026-03-25 10:00:00",
+    "app_path": "",
+    "interval_seconds": null
+  },
+  {
+    "type": "RunScriptTask",
+    "name": "Run Backup",
+    "run_at": "2026-03-25 11:00:00",
+    "script_path": "C:\\Users\\91763\\PycharmProjects\\pythontesting\\script.py",
+    "interval_seconds": null
+  },
+  {
+    "type": "NotificationTask",
+    "name": "Do gaming",
+    "run_at": "2026-03-23 09:00:00",
+    "message": "Time to play games",
+    "interval_seconds": 20
+  }
+]
